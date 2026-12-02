@@ -304,7 +304,7 @@
     "path" : "countries/KZ.txt"
   },
   {
-    "candidates" : 52,
+    "candidates" : 51,
     "code" : "LT",
     "count" : 0,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 116,
+    "candidates" : 117,
     "code" : "SE",
     "count" : 0,
     "enabled" : true,
