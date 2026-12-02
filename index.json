@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 207,
+    "candidates" : 165,
     "code" : "AT",
     "count" : 0,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 4,
+    "candidates" : 5,
     "code" : "CZ",
     "count" : 0,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5480,
+    "candidates" : 5484,
     "code" : "DE",
     "count" : 0,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 51,
+    "candidates" : 53,
     "code" : "FR",
     "count" : 0,
     "enabled" : true,
@@ -208,7 +208,7 @@
     "path" : "countries/GR.txt"
   },
   {
-    "candidates" : 1900,
+    "candidates" : 1901,
     "code" : "HK",
     "count" : 0,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 62,
+    "candidates" : 63,
     "code" : "PL",
     "count" : 0,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 621166,
+    "candidates" : 621199,
     "code" : "US",
     "count" : 0,
     "enabled" : true,
