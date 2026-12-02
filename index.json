@@ -88,7 +88,7 @@
     "path" : "countries/BR.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 54,
     "code" : "CA",
     "count" : 0,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 621199,
+    "candidates" : 621201,
     "code" : "US",
     "count" : 0,
     "enabled" : true,
