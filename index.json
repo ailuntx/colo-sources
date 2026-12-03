@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5493,
+    "candidates" : 5494,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -440,9 +440,9 @@
     "path" : "countries/RO.txt"
   },
   {
-    "candidates" : 12,
+    "candidates" : 11,
     "code" : "RS",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "塞尔维亚",
     "path" : "countries/RS.txt"
