@@ -18,7 +18,7 @@
   {
     "candidates" : 12,
     "code" : "AM",
-    "count" : 2,
+    "count" : 3,
     "enabled" : true,
     "name" : "亚美尼亚",
     "path" : "countries/AM.txt"
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5512,
+    "candidates" : 5513,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 63,
+    "candidates" : 64,
     "code" : "FR",
     "count" : 18,
     "enabled" : true,
@@ -240,9 +240,9 @@
     "path" : "countries/IE.txt"
   },
   {
-    "candidates" : 13,
+    "candidates" : 12,
     "code" : "IL",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "以色列",
     "path" : "countries/IL.txt"
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 38,
+    "candidates" : 37,
     "code" : "IT",
     "count" : 8,
     "enabled" : true,
