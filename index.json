@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 146,
+    "candidates" : 147,
     "code" : "AT",
     "count" : 15,
     "enabled" : true,
@@ -120,9 +120,9 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 6,
+    "candidates" : 4,
     "code" : "CZ",
-    "count" : 2,
+    "count" : 3,
     "enabled" : true,
     "name" : "捷克",
     "path" : "countries/CZ.txt"
@@ -216,7 +216,7 @@
     "path" : "countries/HK.txt"
   },
   {
-    "candidates" : 5,
+    "candidates" : 6,
     "code" : "HU",
     "count" : 0,
     "enabled" : true,
