@@ -328,9 +328,9 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 15,
+    "candidates" : 10,
     "code" : "MD",
-    "count" : 3,
+    "count" : 0,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 38,
+    "candidates" : 43,
     "code" : "RO",
     "count" : 4,
     "enabled" : true,
@@ -530,7 +530,7 @@
   {
     "candidates" : 621213,
     "code" : "US",
-    "count" : 48,
+    "count" : 49,
     "enabled" : true,
     "name" : "美国",
     "path" : "countries/US.txt"
