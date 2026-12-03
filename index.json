@@ -304,9 +304,9 @@
     "path" : "countries/KZ.txt"
   },
   {
-    "candidates" : 52,
+    "candidates" : 30,
     "code" : "LT",
-    "count" : 24,
+    "count" : 8,
     "enabled" : true,
     "name" : "立陶宛",
     "path" : "countries/LT.txt"
@@ -320,7 +320,7 @@
     "path" : "countries/LU.txt"
   },
   {
-    "candidates" : 13,
+    "candidates" : 35,
     "code" : "LV",
     "count" : 0,
     "enabled" : true,
