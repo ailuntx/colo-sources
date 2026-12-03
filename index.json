@@ -90,7 +90,7 @@
   {
     "candidates" : 54,
     "code" : "CA",
-    "count" : 11,
+    "count" : 19,
     "enabled" : true,
     "name" : "加拿大",
     "path" : "countries/CA.txt"
