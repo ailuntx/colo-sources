@@ -136,7 +136,7 @@
     "path" : "countries/DE.txt"
   },
   {
-    "candidates" : 35,
+    "candidates" : 34,
     "code" : "DK",
     "count" : 11,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 61,
+    "candidates" : 62,
     "code" : "FR",
     "count" : 13,
     "enabled" : true,
@@ -418,7 +418,7 @@
   {
     "candidates" : 60,
     "code" : "PL",
-    "count" : 22,
+    "count" : 29,
     "enabled" : true,
     "name" : "波兰",
     "path" : "countries/PL.txt"
