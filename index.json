@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 43,
+    "candidates" : 48,
     "code" : "BG",
     "count" : 15,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 60,
+    "candidates" : 61,
     "code" : "PL",
     "count" : 20,
     "enabled" : true,
@@ -498,13 +498,13 @@
   {
     "candidates" : 8,
     "code" : "TH",
-    "count" : 0,
+    "count" : 5,
     "enabled" : true,
     "name" : "泰国",
     "path" : "countries/TH.txt"
   },
   {
-    "candidates" : 27,
+    "candidates" : 21,
     "code" : "TR",
     "count" : 0,
     "enabled" : true,
