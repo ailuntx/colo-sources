@@ -98,7 +98,7 @@
   {
     "candidates" : 46,
     "code" : "CH",
-    "count" : 23,
+    "count" : 19,
     "enabled" : true,
     "name" : "瑞士",
     "path" : "countries/CH.txt"
@@ -114,7 +114,7 @@
   {
     "candidates" : 4,
     "code" : "CY",
-    "count" : 3,
+    "count" : 0,
     "enabled" : true,
     "name" : "塞浦路斯",
     "path" : "countries/CY.txt"
@@ -442,7 +442,7 @@
   {
     "candidates" : 11,
     "code" : "RS",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "塞尔维亚",
     "path" : "countries/RS.txt"
