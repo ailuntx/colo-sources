@@ -498,7 +498,7 @@
   {
     "candidates" : 8,
     "code" : "TH",
-    "count" : 4,
+    "count" : 5,
     "enabled" : true,
     "name" : "泰国",
     "path" : "countries/TH.txt"
