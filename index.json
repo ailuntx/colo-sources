@@ -472,7 +472,7 @@
     "path" : "countries/SE.txt"
   },
   {
-    "candidates" : 111,
+    "candidates" : 112,
     "code" : "SG",
     "count" : 0,
     "enabled" : true,
@@ -496,7 +496,7 @@
     "path" : "countries/SK.txt"
   },
   {
-    "candidates" : 9,
+    "candidates" : 8,
     "code" : "TH",
     "count" : 0,
     "enabled" : true,
@@ -514,7 +514,7 @@
   {
     "candidates" : 25,
     "code" : "TW",
-    "count" : 0,
+    "count" : 3,
     "enabled" : true,
     "name" : "台湾",
     "path" : "countries/TW.txt"
