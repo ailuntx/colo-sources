@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 113,
+    "candidates" : 116,
     "code" : "AT",
     "count" : 20,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 4,
+    "candidates" : 5,
     "code" : "CZ",
     "count" : 3,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 60,
+    "candidates" : 63,
     "code" : "FR",
     "count" : 18,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 123,
+    "candidates" : 116,
     "code" : "SE",
     "count" : 27,
     "enabled" : true,
