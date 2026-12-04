@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 54,
+    "candidates" : 55,
     "code" : "BG",
     "count" : 17,
     "enabled" : true,
@@ -242,7 +242,7 @@
   {
     "candidates" : 12,
     "code" : "IL",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "以色列",
     "path" : "countries/IL.txt"
@@ -440,9 +440,9 @@
     "path" : "countries/RO.txt"
   },
   {
-    "candidates" : 12,
+    "candidates" : 11,
     "code" : "RS",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "塞尔维亚",
     "path" : "countries/RS.txt"
@@ -458,7 +458,7 @@
   {
     "candidates" : 12,
     "code" : "SA",
-    "count" : 2,
+    "count" : 1,
     "enabled" : true,
     "name" : "沙特阿拉伯",
     "path" : "countries/SA.txt"
