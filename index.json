@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 55,
+    "candidates" : 50,
     "code" : "BG",
     "count" : 18,
     "enabled" : true,
@@ -200,7 +200,7 @@
     "path" : "countries/GE.txt"
   },
   {
-    "candidates" : 6,
+    "candidates" : 11,
     "code" : "GR",
     "count" : 0,
     "enabled" : true,
