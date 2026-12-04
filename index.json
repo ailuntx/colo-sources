@@ -290,7 +290,7 @@
   {
     "candidates" : 46,
     "code" : "KR",
-    "count" : 10,
+    "count" : 16,
     "enabled" : true,
     "name" : "韩国",
     "path" : "countries/KR.txt"
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 57,
+    "candidates" : 56,
     "code" : "NL",
     "count" : 17,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 118,
+    "candidates" : 119,
     "code" : "SE",
     "count" : 27,
     "enabled" : true,
