@@ -64,9 +64,9 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 50,
+    "candidates" : 44,
     "code" : "BG",
-    "count" : 16,
+    "count" : 13,
     "enabled" : true,
     "name" : "保加利亚",
     "path" : "countries/BG.txt"
@@ -504,7 +504,7 @@
     "path" : "countries/TH.txt"
   },
   {
-    "candidates" : 21,
+    "candidates" : 27,
     "code" : "TR",
     "count" : 3,
     "enabled" : true,
