@@ -40,9 +40,9 @@
     "path" : "countries/AT.txt"
   },
   {
-    "candidates" : 83,
+    "candidates" : 82,
     "code" : "AU",
-    "count" : 15,
+    "count" : 13,
     "enabled" : true,
     "name" : "澳大利亚",
     "path" : "countries/AU.txt"
@@ -56,7 +56,7 @@
     "path" : "countries/AZ.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 8,
     "code" : "BE",
     "count" : 1,
     "enabled" : true,
