@@ -56,9 +56,9 @@
     "path" : "countries/AZ.txt"
   },
   {
-    "candidates" : 8,
+    "candidates" : 7,
     "code" : "BE",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "比利时",
     "path" : "countries/BE.txt"
@@ -66,7 +66,7 @@
   {
     "candidates" : 44,
     "code" : "BG",
-    "count" : 13,
+    "count" : 15,
     "enabled" : true,
     "name" : "保加利亚",
     "path" : "countries/BG.txt"
@@ -168,7 +168,7 @@
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 36,
+    "candidates" : 37,
     "code" : "FI",
     "count" : 13,
     "enabled" : true,
