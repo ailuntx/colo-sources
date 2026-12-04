@@ -258,7 +258,7 @@
   {
     "candidates" : 15,
     "code" : "IS",
-    "count" : 5,
+    "count" : 3,
     "enabled" : true,
     "name" : "冰岛",
     "path" : "countries/IS.txt"
@@ -328,9 +328,9 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 15,
+    "candidates" : 13,
     "code" : "MD",
-    "count" : 7,
+    "count" : 1,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 43,
+    "candidates" : 45,
     "code" : "RO",
     "count" : 6,
     "enabled" : true,
