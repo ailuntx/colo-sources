@@ -258,7 +258,7 @@
   {
     "candidates" : 15,
     "code" : "IS",
-    "count" : 2,
+    "count" : 6,
     "enabled" : true,
     "name" : "冰岛",
     "path" : "countries/IS.txt"
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 73,
+    "candidates" : 72,
     "code" : "PL",
     "count" : 21,
     "enabled" : true,
@@ -504,7 +504,7 @@
     "path" : "countries/TH.txt"
   },
   {
-    "candidates" : 27,
+    "candidates" : 28,
     "code" : "TR",
     "count" : 3,
     "enabled" : true,
