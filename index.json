@@ -152,7 +152,7 @@
     "path" : "countries/DO.txt"
   },
   {
-    "candidates" : 31,
+    "candidates" : 33,
     "code" : "EE",
     "count" : 12,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 618576,
+    "candidates" : 618574,
     "code" : "US",
     "count" : 47,
     "enabled" : true,
