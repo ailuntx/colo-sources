@@ -50,7 +50,7 @@
   {
     "candidates" : 3,
     "code" : "AZ",
-    "count" : 2,
+    "count" : 1,
     "enabled" : true,
     "name" : "阿塞拜疆",
     "path" : "countries/AZ.txt"
@@ -408,7 +408,7 @@
     "path" : "countries/PH.txt"
   },
   {
-    "candidates" : 1,
+    "candidates" : 0,
     "code" : "PK",
     "count" : 0,
     "enabled" : true,
@@ -472,7 +472,7 @@
     "path" : "countries/SE.txt"
   },
   {
-    "candidates" : 112,
+    "candidates" : 113,
     "code" : "SG",
     "count" : 41,
     "enabled" : true,
