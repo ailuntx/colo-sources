@@ -434,7 +434,7 @@
   {
     "candidates" : 39,
     "code" : "RO",
-    "count" : 3,
+    "count" : 4,
     "enabled" : true,
     "name" : "罗马尼亚",
     "path" : "countries/RO.txt"
@@ -530,7 +530,7 @@
   {
     "candidates" : 618281,
     "code" : "US",
-    "count" : 47,
+    "count" : 34,
     "enabled" : true,
     "name" : "美国",
     "path" : "countries/US.txt"
