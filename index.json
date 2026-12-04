@@ -168,7 +168,7 @@
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 34,
+    "candidates" : 36,
     "code" : "FI",
     "count" : 12,
     "enabled" : true,
@@ -304,7 +304,7 @@
     "path" : "countries/KZ.txt"
   },
   {
-    "candidates" : 44,
+    "candidates" : 46,
     "code" : "LT",
     "count" : 13,
     "enabled" : true,
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 57,
     "code" : "NL",
     "count" : 12,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 170,
+    "candidates" : 173,
     "code" : "PL",
     "count" : 29,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 120,
+    "candidates" : 112,
     "code" : "SE",
     "count" : 34,
     "enabled" : true,
@@ -474,7 +474,7 @@
   {
     "candidates" : 111,
     "code" : "SG",
-    "count" : 41,
+    "count" : 39,
     "enabled" : true,
     "name" : "新加坡",
     "path" : "countries/SG.txt"
