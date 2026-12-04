@@ -250,7 +250,7 @@
   {
     "candidates" : 63,
     "code" : "IN",
-    "count" : 10,
+    "count" : 8,
     "enabled" : true,
     "name" : "印度",
     "path" : "countries/IN.txt"
@@ -266,7 +266,7 @@
   {
     "candidates" : 36,
     "code" : "IT",
-    "count" : 6,
+    "count" : 5,
     "enabled" : true,
     "name" : "意大利",
     "path" : "countries/IT.txt"
