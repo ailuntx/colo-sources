@@ -98,7 +98,7 @@
   {
     "candidates" : 46,
     "code" : "CH",
-    "count" : 26,
+    "count" : 17,
     "enabled" : true,
     "name" : "瑞士",
     "path" : "countries/CH.txt"
@@ -290,7 +290,7 @@
   {
     "candidates" : 46,
     "code" : "KR",
-    "count" : 14,
+    "count" : 12,
     "enabled" : true,
     "name" : "韩国",
     "path" : "countries/KR.txt"
