@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 517,
+    "candidates" : 515,
     "code" : "AT",
     "count" : 16,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 37,
+    "candidates" : 38,
     "code" : "CZ",
     "count" : 3,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4902,
+    "candidates" : 4903,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -154,7 +154,7 @@
   {
     "candidates" : 30,
     "code" : "EE",
-    "count" : 8,
+    "count" : 9,
     "enabled" : true,
     "name" : "爱沙尼亚",
     "path" : "countries/EE.txt"
