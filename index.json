@@ -442,7 +442,7 @@
   {
     "candidates" : 11,
     "code" : "RS",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "塞尔维亚",
     "path" : "countries/RS.txt"
