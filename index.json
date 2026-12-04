@@ -528,9 +528,9 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 621227,
+    "candidates" : 621229,
     "code" : "US",
-    "count" : 48,
+    "count" : 47,
     "enabled" : true,
     "name" : "美国",
     "path" : "countries/US.txt"
