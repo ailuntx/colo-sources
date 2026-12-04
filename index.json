@@ -42,7 +42,7 @@
   {
     "candidates" : 81,
     "code" : "AU",
-    "count" : 16,
+    "count" : 15,
     "enabled" : true,
     "name" : "澳大利亚",
     "path" : "countries/AU.txt"
@@ -152,7 +152,7 @@
     "path" : "countries/DO.txt"
   },
   {
-    "candidates" : 33,
+    "candidates" : 34,
     "code" : "EE",
     "count" : 12,
     "enabled" : true,
@@ -250,7 +250,7 @@
   {
     "candidates" : 63,
     "code" : "IN",
-    "count" : 20,
+    "count" : 16,
     "enabled" : true,
     "name" : "印度",
     "path" : "countries/IN.txt"
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 618574,
+    "candidates" : 618573,
     "code" : "US",
     "count" : 47,
     "enabled" : true,
