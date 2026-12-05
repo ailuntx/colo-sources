@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 58,
+    "candidates" : 59,
     "code" : "PL",
     "count" : 25,
     "enabled" : true,
@@ -520,7 +520,7 @@
     "path" : "countries/TW.txt"
   },
   {
-    "candidates" : 2,
+    "candidates" : 1,
     "code" : "UA",
     "count" : 0,
     "enabled" : true,
