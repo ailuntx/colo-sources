@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 104,
+    "candidates" : 105,
     "code" : "FR",
     "count" : 18,
     "enabled" : true,
@@ -290,7 +290,7 @@
   {
     "candidates" : 46,
     "code" : "KR",
-    "count" : 9,
+    "count" : 18,
     "enabled" : true,
     "name" : "韩国",
     "path" : "countries/KR.txt"
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 57,
+    "candidates" : 56,
     "code" : "NL",
     "count" : 19,
     "enabled" : true,
