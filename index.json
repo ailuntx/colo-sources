@@ -360,7 +360,7 @@
     "path" : "countries/MZ.txt"
   },
   {
-    "candidates" : 1,
+    "candidates" : 0,
     "code" : "NG",
     "count" : 0,
     "enabled" : true,
@@ -424,9 +424,9 @@
     "path" : "countries/PL.txt"
   },
   {
-    "candidates" : 0,
+    "candidates" : 1,
     "code" : "PT",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "葡萄牙",
     "path" : "countries/PT.txt"
