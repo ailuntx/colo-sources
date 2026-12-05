@@ -40,7 +40,7 @@
     "path" : "countries/AT.txt"
   },
   {
-    "candidates" : 82,
+    "candidates" : 83,
     "code" : "AU",
     "count" : 13,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 45,
+    "candidates" : 44,
     "code" : "ES",
     "count" : 20,
     "enabled" : true,
