@@ -448,7 +448,7 @@
     "path" : "countries/RS.txt"
   },
   {
-    "candidates" : 5,
+    "candidates" : 7,
     "code" : "RU",
     "count" : 2,
     "enabled" : true,
@@ -464,9 +464,9 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 118,
+    "candidates" : 116,
     "code" : "SE",
-    "count" : 39,
+    "count" : 37,
     "enabled" : true,
     "name" : "瑞典",
     "path" : "countries/SE.txt"
