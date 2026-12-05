@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 539,
+    "candidates" : 536,
     "code" : "AT",
     "count" : 20,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4994,
+    "candidates" : 4997,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
