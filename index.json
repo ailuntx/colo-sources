@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 564,
+    "candidates" : 567,
     "code" : "AT",
     "count" : 23,
     "enabled" : true,
@@ -64,9 +64,9 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 44,
+    "candidates" : 43,
     "code" : "BG",
-    "count" : 13,
+    "count" : 12,
     "enabled" : true,
     "name" : "保加利亚",
     "path" : "countries/BG.txt"
@@ -88,7 +88,7 @@
     "path" : "countries/BR.txt"
   },
   {
-    "candidates" : 54,
+    "candidates" : 55,
     "code" : "CA",
     "count" : 17,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 3,
+    "candidates" : 4,
     "code" : "CZ",
     "count" : 3,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4999,
+    "candidates" : 5001,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -152,7 +152,7 @@
     "path" : "countries/DO.txt"
   },
   {
-    "candidates" : 31,
+    "candidates" : 33,
     "code" : "EE",
     "count" : 14,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 44,
+    "candidates" : 45,
     "code" : "ES",
     "count" : 20,
     "enabled" : true,
@@ -200,7 +200,7 @@
     "path" : "countries/GE.txt"
   },
   {
-    "candidates" : 11,
+    "candidates" : 12,
     "code" : "GR",
     "count" : 4,
     "enabled" : true,
@@ -208,7 +208,7 @@
     "path" : "countries/GR.txt"
   },
   {
-    "candidates" : 5174,
+    "candidates" : 5179,
     "code" : "HK",
     "count" : 42,
     "enabled" : true,
@@ -216,9 +216,9 @@
     "path" : "countries/HK.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 5,
     "code" : "HU",
-    "count" : 2,
+    "count" : 0,
     "enabled" : true,
     "name" : "匈牙利",
     "path" : "countries/HU.txt"
@@ -248,7 +248,7 @@
     "path" : "countries/IL.txt"
   },
   {
-    "candidates" : 64,
+    "candidates" : 65,
     "code" : "IN",
     "count" : 20,
     "enabled" : true,
@@ -272,7 +272,7 @@
     "path" : "countries/IT.txt"
   },
   {
-    "candidates" : 135,
+    "candidates" : 136,
     "code" : "JP",
     "count" : 19,
     "enabled" : true,
@@ -296,7 +296,7 @@
     "path" : "countries/KR.txt"
   },
   {
-    "candidates" : 18,
+    "candidates" : 21,
     "code" : "KZ",
     "count" : 0,
     "enabled" : true,
@@ -328,9 +328,9 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 15,
+    "candidates" : 14,
     "code" : "MD",
-    "count" : 7,
+    "count" : 6,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 57,
     "code" : "NL",
     "count" : 19,
     "enabled" : true,
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 37,
+    "candidates" : 38,
     "code" : "RO",
     "count" : 6,
     "enabled" : true,
@@ -448,7 +448,7 @@
     "path" : "countries/RS.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 8,
     "code" : "RU",
     "count" : 2,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 116,
+    "candidates" : 119,
     "code" : "SE",
     "count" : 38,
     "enabled" : true,
@@ -472,7 +472,7 @@
     "path" : "countries/SE.txt"
   },
   {
-    "candidates" : 117,
+    "candidates" : 118,
     "code" : "SG",
     "count" : 37,
     "enabled" : true,
