@@ -330,7 +330,7 @@
   {
     "candidates" : 17,
     "code" : "MD",
-    "count" : 7,
+    "count" : 4,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
@@ -338,7 +338,7 @@
   {
     "candidates" : 7,
     "code" : "MX",
-    "count" : 4,
+    "count" : 2,
     "enabled" : true,
     "name" : "墨西哥",
     "path" : "countries/MX.txt"
@@ -538,7 +538,7 @@
   {
     "candidates" : 22,
     "code" : "ZA",
-    "count" : 5,
+    "count" : 3,
     "enabled" : true,
     "name" : "南非",
     "path" : "countries/ZA.txt"
