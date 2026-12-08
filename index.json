@@ -450,7 +450,7 @@
   {
     "candidates" : 10,
     "code" : "RU",
-    "count" : 2,
+    "count" : 6,
     "enabled" : true,
     "name" : "俄罗斯",
     "path" : "countries/RU.txt"
