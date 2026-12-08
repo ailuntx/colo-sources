@@ -1,6 +1,6 @@
 [
   {
-    "candidates" : 12,
+    "candidates" : 13,
     "code" : "AE",
     "count" : 3,
     "enabled" : true,
@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 556,
+    "candidates" : 559,
     "code" : "AT",
     "count" : 16,
     "enabled" : true,
@@ -40,7 +40,7 @@
     "path" : "countries/AT.txt"
   },
   {
-    "candidates" : 84,
+    "candidates" : 85,
     "code" : "AU",
     "count" : 18,
     "enabled" : true,
@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 46,
+    "candidates" : 48,
     "code" : "BG",
     "count" : 12,
     "enabled" : true,
@@ -112,7 +112,7 @@
     "path" : "countries/CL.txt"
   },
   {
-    "candidates" : 4,
+    "candidates" : 6,
     "code" : "CY",
     "count" : 3,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 13,
+    "candidates" : 19,
     "code" : "CZ",
     "count" : 3,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5001,
+    "candidates" : 4988,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -136,7 +136,7 @@
     "path" : "countries/DE.txt"
   },
   {
-    "candidates" : 41,
+    "candidates" : 44,
     "code" : "DK",
     "count" : 8,
     "enabled" : true,
@@ -160,15 +160,15 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 43,
+    "candidates" : 44,
     "code" : "ES",
-    "count" : 18,
+    "count" : 17,
     "enabled" : true,
     "name" : "西班牙",
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 45,
+    "candidates" : 46,
     "code" : "FI",
     "count" : 20,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 117,
+    "candidates" : 118,
     "code" : "FR",
     "count" : 18,
     "enabled" : true,
@@ -192,7 +192,7 @@
     "path" : "countries/GB.txt"
   },
   {
-    "candidates" : 1,
+    "candidates" : 2,
     "code" : "GE",
     "count" : 1,
     "enabled" : true,
@@ -208,7 +208,7 @@
     "path" : "countries/GR.txt"
   },
   {
-    "candidates" : 5182,
+    "candidates" : 5180,
     "code" : "HK",
     "count" : 42,
     "enabled" : true,
@@ -240,9 +240,9 @@
     "path" : "countries/IE.txt"
   },
   {
-    "candidates" : 13,
+    "candidates" : 12,
     "code" : "IL",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "以色列",
     "path" : "countries/IL.txt"
@@ -256,7 +256,7 @@
     "path" : "countries/IN.txt"
   },
   {
-    "candidates" : 15,
+    "candidates" : 16,
     "code" : "IS",
     "count" : 2,
     "enabled" : true,
@@ -296,7 +296,7 @@
     "path" : "countries/KR.txt"
   },
   {
-    "candidates" : 27,
+    "candidates" : 29,
     "code" : "KZ",
     "count" : 0,
     "enabled" : true,
@@ -304,7 +304,7 @@
     "path" : "countries/KZ.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 60,
     "code" : "LT",
     "count" : 28,
     "enabled" : true,
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 70,
+    "candidates" : 74,
     "code" : "NL",
     "count" : 19,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 68,
+    "candidates" : 69,
     "code" : "PL",
     "count" : 16,
     "enabled" : true,
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 41,
+    "candidates" : 40,
     "code" : "RO",
     "count" : 6,
     "enabled" : true,
@@ -448,7 +448,7 @@
     "path" : "countries/RS.txt"
   },
   {
-    "candidates" : 8,
+    "candidates" : 10,
     "code" : "RU",
     "count" : 2,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 127,
+    "candidates" : 130,
     "code" : "SE",
     "count" : 38,
     "enabled" : true,
@@ -504,7 +504,7 @@
     "path" : "countries/TH.txt"
   },
   {
-    "candidates" : 30,
+    "candidates" : 31,
     "code" : "TR",
     "count" : 12,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 618234,
+    "candidates" : 618238,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
