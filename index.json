@@ -56,7 +56,7 @@
     "path" : "countries/AZ.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 8,
     "code" : "BE",
     "count" : 1,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 48,
+    "candidates" : 47,
     "code" : "ES",
     "count" : 18,
     "enabled" : true,
