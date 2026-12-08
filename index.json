@@ -272,7 +272,7 @@
     "path" : "countries/IT.txt"
   },
   {
-    "candidates" : 138,
+    "candidates" : 137,
     "code" : "JP",
     "count" : 18,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 618470,
+    "candidates" : 618471,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
