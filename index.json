@@ -208,7 +208,7 @@
     "path" : "countries/GR.txt"
   },
   {
-    "candidates" : 5129,
+    "candidates" : 5173,
     "code" : "HK",
     "count" : 42,
     "enabled" : true,
@@ -272,7 +272,7 @@
     "path" : "countries/IT.txt"
   },
   {
-    "candidates" : 129,
+    "candidates" : 133,
     "code" : "JP",
     "count" : 19,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 59,
+    "candidates" : 60,
     "code" : "PL",
     "count" : 25,
     "enabled" : true,
@@ -472,7 +472,7 @@
     "path" : "countries/SE.txt"
   },
   {
-    "candidates" : 111,
+    "candidates" : 113,
     "code" : "SG",
     "count" : 38,
     "enabled" : true,
@@ -496,9 +496,9 @@
     "path" : "countries/SK.txt"
   },
   {
-    "candidates" : 10,
+    "candidates" : 9,
     "code" : "TH",
-    "count" : 6,
+    "count" : 5,
     "enabled" : true,
     "name" : "泰国",
     "path" : "countries/TH.txt"
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 618278,
+    "candidates" : 618235,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
