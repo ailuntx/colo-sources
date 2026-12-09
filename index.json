@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 48,
+    "candidates" : 49,
     "code" : "ES",
     "count" : 13,
     "enabled" : true,
@@ -328,7 +328,7 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 17,
+    "candidates" : 16,
     "code" : "MD",
     "count" : 0,
     "enabled" : true,
@@ -530,7 +530,7 @@
   {
     "candidates" : 564517,
     "code" : "US",
-    "count" : 50,
+    "count" : 49,
     "enabled" : true,
     "name" : "美国",
     "path" : "countries/US.txt"
