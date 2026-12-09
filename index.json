@@ -96,7 +96,7 @@
     "path" : "countries/CA.txt"
   },
   {
-    "candidates" : 50,
+    "candidates" : 49,
     "code" : "CH",
     "count" : 20,
     "enabled" : true,
@@ -328,7 +328,7 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 11,
+    "candidates" : 12,
     "code" : "MD",
     "count" : 0,
     "enabled" : true,
