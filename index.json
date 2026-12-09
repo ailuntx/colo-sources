@@ -1,6 +1,6 @@
 [
   {
-    "candidates" : 10,
+    "candidates" : 12,
     "code" : "AE",
     "count" : 3,
     "enabled" : true,
@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 579,
+    "candidates" : 586,
     "code" : "AT",
     "count" : 20,
     "enabled" : true,
@@ -176,9 +176,9 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 77,
+    "candidates" : 67,
     "code" : "FR",
-    "count" : 10,
+    "count" : 8,
     "enabled" : true,
     "name" : "法国",
     "path" : "countries/FR.txt"
@@ -392,7 +392,7 @@
     "path" : "countries/NZ.txt"
   },
   {
-    "candidates" : 4,
+    "candidates" : 5,
     "code" : "OM",
     "count" : 0,
     "enabled" : true,
