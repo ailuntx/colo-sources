@@ -370,7 +370,7 @@
   {
     "candidates" : 75,
     "code" : "NL",
-    "count" : 28,
+    "count" : 21,
     "enabled" : true,
     "name" : "荷兰",
     "path" : "countries/NL.txt"
