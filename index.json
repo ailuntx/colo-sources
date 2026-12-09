@@ -506,7 +506,7 @@
   {
     "candidates" : 31,
     "code" : "TR",
-    "count" : 8,
+    "count" : 6,
     "enabled" : true,
     "name" : "土耳其",
     "path" : "countries/TR.txt"
