@@ -538,7 +538,7 @@
   {
     "candidates" : 23,
     "code" : "ZA",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "南非",
     "path" : "countries/ZA.txt"
