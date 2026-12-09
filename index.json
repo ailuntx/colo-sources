@@ -184,7 +184,7 @@
     "path" : "countries/FR.txt"
   },
   {
-    "candidates" : 35094,
+    "candidates" : 35152,
     "code" : "GB",
     "count" : 50,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 576840,
+    "candidates" : 576782,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
