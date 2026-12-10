@@ -106,7 +106,7 @@
   {
     "candidates" : 6,
     "code" : "CL",
-    "count" : 2,
+    "count" : 3,
     "enabled" : true,
     "name" : "智利",
     "path" : "countries/CL.txt"
@@ -184,7 +184,7 @@
     "path" : "countries/FR.txt"
   },
   {
-    "candidates" : 35140,
+    "candidates" : 35138,
     "code" : "GB",
     "count" : 50,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 564816,
+    "candidates" : 564818,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
