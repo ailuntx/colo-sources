@@ -146,7 +146,7 @@
   {
     "candidates" : 1,
     "code" : "DO",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "多米尼加共和国",
     "path" : "countries/DO.txt"
@@ -178,7 +178,7 @@
   {
     "candidates" : 48,
     "code" : "FR",
-    "count" : 19,
+    "count" : 17,
     "enabled" : true,
     "name" : "法国",
     "path" : "countries/FR.txt"
