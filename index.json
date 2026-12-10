@@ -18,7 +18,7 @@
   {
     "candidates" : 12,
     "code" : "AM",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "亚美尼亚",
     "path" : "countries/AM.txt"
@@ -266,7 +266,7 @@
   {
     "candidates" : 39,
     "code" : "IT",
-    "count" : 7,
+    "count" : 6,
     "enabled" : true,
     "name" : "意大利",
     "path" : "countries/IT.txt"
