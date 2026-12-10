@@ -210,7 +210,7 @@
   {
     "candidates" : 58558,
     "code" : "HK",
-    "count" : 3,
+    "count" : 47,
     "enabled" : true,
     "name" : "香港",
     "path" : "countries/HK.txt"
