@@ -272,9 +272,9 @@
     "path" : "countries/IT.txt"
   },
   {
-    "candidates" : 137,
+    "candidates" : 136,
     "code" : "JP",
-    "count" : 25,
+    "count" : 24,
     "enabled" : true,
     "name" : "日本",
     "path" : "countries/JP.txt"
@@ -288,7 +288,7 @@
     "path" : "countries/KG.txt"
   },
   {
-    "candidates" : 50,
+    "candidates" : 51,
     "code" : "KR",
     "count" : 11,
     "enabled" : true,
@@ -538,7 +538,7 @@
   {
     "candidates" : 23,
     "code" : "ZA",
-    "count" : 1,
+    "count" : 3,
     "enabled" : true,
     "name" : "南非",
     "path" : "countries/ZA.txt"
