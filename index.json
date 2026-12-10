@@ -288,9 +288,9 @@
     "path" : "countries/KG.txt"
   },
   {
-    "candidates" : 51,
+    "candidates" : 50,
     "code" : "KR",
-    "count" : 11,
+    "count" : 10,
     "enabled" : true,
     "name" : "韩国",
     "path" : "countries/KR.txt"
@@ -298,7 +298,7 @@
   {
     "candidates" : 29,
     "code" : "KZ",
-    "count" : 9,
+    "count" : 11,
     "enabled" : true,
     "name" : "哈萨克斯坦",
     "path" : "countries/KZ.txt"
@@ -472,7 +472,7 @@
     "path" : "countries/SE.txt"
   },
   {
-    "candidates" : 121,
+    "candidates" : 122,
     "code" : "SG",
     "count" : 21,
     "enabled" : true,
