@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5068,
+    "candidates" : 5069,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -290,7 +290,7 @@
   {
     "candidates" : 50,
     "code" : "KR",
-    "count" : 17,
+    "count" : 11,
     "enabled" : true,
     "name" : "韩国",
     "path" : "countries/KR.txt"
@@ -368,9 +368,9 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 75,
+    "candidates" : 74,
     "code" : "NL",
-    "count" : 22,
+    "count" : 21,
     "enabled" : true,
     "name" : "荷兰",
     "path" : "countries/NL.txt"
