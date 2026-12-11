@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 51,
+    "candidates" : 53,
     "code" : "BG",
     "count" : 19,
     "enabled" : true,
@@ -504,9 +504,9 @@
     "path" : "countries/TH.txt"
   },
   {
-    "candidates" : 31,
+    "candidates" : 29,
     "code" : "TR",
-    "count" : 9,
+    "count" : 8,
     "enabled" : true,
     "name" : "土耳其",
     "path" : "countries/TR.txt"
