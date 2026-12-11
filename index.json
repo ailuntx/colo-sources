@@ -474,7 +474,7 @@
   {
     "candidates" : 122,
     "code" : "SG",
-    "count" : 21,
+    "count" : 35,
     "enabled" : true,
     "name" : "新加坡",
     "path" : "countries/SG.txt"
