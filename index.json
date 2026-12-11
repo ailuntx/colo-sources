@@ -18,7 +18,7 @@
   {
     "candidates" : 12,
     "code" : "AM",
-    "count" : 1,
+    "count" : 3,
     "enabled" : true,
     "name" : "亚美尼亚",
     "path" : "countries/AM.txt"
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 9,
     "code" : "CZ",
     "count" : 7,
     "enabled" : true,
@@ -216,9 +216,9 @@
     "path" : "countries/HK.txt"
   },
   {
-    "candidates" : 7,
+    "candidates" : 5,
     "code" : "HU",
-    "count" : 2,
+    "count" : 0,
     "enabled" : true,
     "name" : "匈牙利",
     "path" : "countries/HU.txt"
