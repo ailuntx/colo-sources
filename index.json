@@ -330,7 +330,7 @@
   {
     "candidates" : 16,
     "code" : "MD",
-    "count" : 0,
+    "count" : 8,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
@@ -538,7 +538,7 @@
   {
     "candidates" : 22,
     "code" : "ZA",
-    "count" : 4,
+    "count" : 3,
     "enabled" : true,
     "name" : "南非",
     "path" : "countries/ZA.txt"
