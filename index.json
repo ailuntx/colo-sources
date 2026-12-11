@@ -338,7 +338,7 @@
   {
     "candidates" : 7,
     "code" : "MX",
-    "count" : 4,
+    "count" : 5,
     "enabled" : true,
     "name" : "墨西哥",
     "path" : "countries/MX.txt"
@@ -424,7 +424,7 @@
     "path" : "countries/PL.txt"
   },
   {
-    "candidates" : 0,
+    "candidates" : 1,
     "code" : "PT",
     "count" : 0,
     "enabled" : true,
@@ -536,7 +536,7 @@
     "path" : "countries/US.txt"
   },
   {
-    "candidates" : 23,
+    "candidates" : 22,
     "code" : "ZA",
     "count" : 2,
     "enabled" : true,
