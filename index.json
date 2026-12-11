@@ -168,9 +168,9 @@
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 45,
+    "candidates" : 43,
     "code" : "FI",
-    "count" : 26,
+    "count" : 24,
     "enabled" : true,
     "name" : "芬兰",
     "path" : "countries/FI.txt"
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 141,
+    "candidates" : 143,
     "code" : "SE",
     "count" : 37,
     "enabled" : true,
