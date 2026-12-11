@@ -1,6 +1,6 @@
 [
   {
-    "candidates" : 12,
+    "candidates" : 11,
     "code" : "AE",
     "count" : 3,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 47,
+    "candidates" : 48,
     "code" : "FR",
     "count" : 22,
     "enabled" : true,
