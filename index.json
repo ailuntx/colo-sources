@@ -170,7 +170,7 @@
   {
     "candidates" : 43,
     "code" : "FI",
-    "count" : 24,
+    "count" : 25,
     "enabled" : true,
     "name" : "芬兰",
     "path" : "countries/FI.txt"
@@ -194,7 +194,7 @@
   {
     "candidates" : 2,
     "code" : "GE",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "格鲁吉亚",
     "path" : "countries/GE.txt"
