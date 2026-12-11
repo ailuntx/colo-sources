@@ -168,9 +168,9 @@
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 46,
+    "candidates" : 45,
     "code" : "FI",
-    "count" : 27,
+    "count" : 26,
     "enabled" : true,
     "name" : "芬兰",
     "path" : "countries/FI.txt"
@@ -178,7 +178,7 @@
   {
     "candidates" : 46,
     "code" : "FR",
-    "count" : 20,
+    "count" : 22,
     "enabled" : true,
     "name" : "法国",
     "path" : "countries/FR.txt"
@@ -402,7 +402,7 @@
   {
     "candidates" : 4,
     "code" : "PH",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "菲律宾",
     "path" : "countries/PH.txt"
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 140,
+    "candidates" : 141,
     "code" : "SE",
     "count" : 37,
     "enabled" : true,
