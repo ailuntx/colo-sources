@@ -2,7 +2,7 @@
   {
     "candidates" : 12,
     "code" : "AE",
-    "count" : 3,
+    "count" : 4,
     "enabled" : true,
     "name" : "阿拉伯联合酋长国",
     "path" : "countries/AE.txt"
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 45,
+    "candidates" : 46,
     "code" : "FR",
     "count" : 15,
     "enabled" : true,
@@ -392,9 +392,9 @@
     "path" : "countries/NZ.txt"
   },
   {
-    "candidates" : 6,
+    "candidates" : 5,
     "code" : "OM",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "阿曼",
     "path" : "countries/OM.txt"
