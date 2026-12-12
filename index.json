@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 52,
+    "candidates" : 53,
     "code" : "BG",
     "count" : 19,
     "enabled" : true,
@@ -432,9 +432,9 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 41,
+    "candidates" : 40,
     "code" : "RO",
-    "count" : 8,
+    "count" : 3,
     "enabled" : true,
     "name" : "罗马尼亚",
     "path" : "countries/RO.txt"
