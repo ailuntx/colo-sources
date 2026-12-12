@@ -258,7 +258,7 @@
   {
     "candidates" : 16,
     "code" : "IS",
-    "count" : 7,
+    "count" : 5,
     "enabled" : true,
     "name" : "冰岛",
     "path" : "countries/IS.txt"
