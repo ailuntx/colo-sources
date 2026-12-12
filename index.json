@@ -330,7 +330,7 @@
   {
     "candidates" : 15,
     "code" : "MD",
-    "count" : 7,
+    "count" : 3,
     "enabled" : true,
     "name" : "摩尔多瓦",
     "path" : "countries/MD.txt"
