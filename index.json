@@ -90,7 +90,7 @@
   {
     "candidates" : 60,
     "code" : "CA",
-    "count" : 20,
+    "count" : 7,
     "enabled" : true,
     "name" : "加拿大",
     "path" : "countries/CA.txt"
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 8,
+    "candidates" : 7,
     "code" : "CZ",
     "count" : 6,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5152,
+    "candidates" : 5153,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
