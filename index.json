@@ -178,7 +178,7 @@
   {
     "candidates" : 70,
     "code" : "FR",
-    "count" : 13,
+    "count" : 11,
     "enabled" : true,
     "name" : "法国",
     "path" : "countries/FR.txt"
@@ -450,7 +450,7 @@
   {
     "candidates" : 6,
     "code" : "RU",
-    "count" : 2,
+    "count" : 3,
     "enabled" : true,
     "name" : "俄罗斯",
     "path" : "countries/RU.txt"
