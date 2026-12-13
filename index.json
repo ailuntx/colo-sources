@@ -328,7 +328,7 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 16,
+    "candidates" : 15,
     "code" : "MD",
     "count" : 5,
     "enabled" : true,
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 40,
+    "candidates" : 41,
     "code" : "RO",
     "count" : 8,
     "enabled" : true,
