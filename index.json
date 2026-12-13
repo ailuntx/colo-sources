@@ -34,7 +34,7 @@
   {
     "candidates" : 408,
     "code" : "AT",
-    "count" : 19,
+    "count" : 24,
     "enabled" : true,
     "name" : "奥地利",
     "path" : "countries/AT.txt"
@@ -42,7 +42,7 @@
   {
     "candidates" : 85,
     "code" : "AU",
-    "count" : 16,
+    "count" : 15,
     "enabled" : true,
     "name" : "澳大利亚",
     "path" : "countries/AU.txt"
