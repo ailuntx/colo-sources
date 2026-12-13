@@ -296,9 +296,9 @@
     "path" : "countries/KR.txt"
   },
   {
-    "candidates" : 29,
+    "candidates" : 28,
     "code" : "KZ",
-    "count" : 8,
+    "count" : 7,
     "enabled" : true,
     "name" : "哈萨克斯坦",
     "path" : "countries/KZ.txt"
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 76,
+    "candidates" : 77,
     "code" : "NL",
     "count" : 28,
     "enabled" : true,
