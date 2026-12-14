@@ -424,7 +424,7 @@
     "path" : "countries/PL.txt"
   },
   {
-    "candidates" : 0,
+    "candidates" : 1,
     "code" : "PT",
     "count" : 0,
     "enabled" : true,
@@ -536,7 +536,7 @@
     "path" : "countries/US.txt"
   },
   {
-    "candidates" : 23,
+    "candidates" : 22,
     "code" : "ZA",
     "count" : 3,
     "enabled" : true,
