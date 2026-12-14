@@ -306,7 +306,7 @@
   {
     "candidates" : 57,
     "code" : "LT",
-    "count" : 9,
+    "count" : 30,
     "enabled" : true,
     "name" : "立陶宛",
     "path" : "countries/LT.txt"
