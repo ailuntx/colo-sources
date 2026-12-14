@@ -82,13 +82,13 @@
   {
     "candidates" : 17,
     "code" : "BR",
-    "count" : 5,
+    "count" : 4,
     "enabled" : true,
     "name" : "巴西",
     "path" : "countries/BR.txt"
   },
   {
-    "candidates" : 66,
+    "candidates" : 68,
     "code" : "CA",
     "count" : 20,
     "enabled" : true,
@@ -152,7 +152,7 @@
     "path" : "countries/DO.txt"
   },
   {
-    "candidates" : 35,
+    "candidates" : 36,
     "code" : "EE",
     "count" : 15,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 564891,
+    "candidates" : 564890,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
