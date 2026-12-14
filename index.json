@@ -274,7 +274,7 @@
   {
     "candidates" : 107,
     "code" : "JP",
-    "count" : 22,
+    "count" : 14,
     "enabled" : true,
     "name" : "日本",
     "path" : "countries/JP.txt"
