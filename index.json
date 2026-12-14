@@ -160,9 +160,9 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 48,
+    "candidates" : 47,
     "code" : "ES",
-    "count" : 20,
+    "count" : 19,
     "enabled" : true,
     "name" : "西班牙",
     "path" : "countries/ES.txt"
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 52,
+    "candidates" : 53,
     "code" : "FR",
     "count" : 19,
     "enabled" : true,
@@ -506,7 +506,7 @@
   {
     "candidates" : 31,
     "code" : "TR",
-    "count" : 10,
+    "count" : 12,
     "enabled" : true,
     "name" : "土耳其",
     "path" : "countries/TR.txt"
