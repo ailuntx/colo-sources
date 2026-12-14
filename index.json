@@ -418,7 +418,7 @@
   {
     "candidates" : 67,
     "code" : "PL",
-    "count" : 25,
+    "count" : 27,
     "enabled" : true,
     "name" : "波兰",
     "path" : "countries/PL.txt"
