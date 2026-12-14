@@ -344,7 +344,7 @@
     "path" : "countries/MX.txt"
   },
   {
-    "candidates" : 0,
+    "candidates" : 1,
     "code" : "MY",
     "count" : 0,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 564892,
+    "candidates" : 564891,
     "code" : "US",
     "count" : 50,
     "enabled" : true,
