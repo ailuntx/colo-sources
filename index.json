@@ -34,7 +34,7 @@
   {
     "candidates" : 395,
     "code" : "AT",
-    "count" : 24,
+    "count" : 20,
     "enabled" : true,
     "name" : "奥地利",
     "path" : "countries/AT.txt"
