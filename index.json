@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4969,
+    "candidates" : 4967,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 420,
+    "candidates" : 421,
     "code" : "ES",
     "count" : 22,
     "enabled" : true,
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 54,
+    "candidates" : 55,
     "code" : "IT",
     "count" : 14,
     "enabled" : true,
