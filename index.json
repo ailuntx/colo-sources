@@ -208,7 +208,7 @@
     "path" : "countries/GR.txt"
   },
   {
-    "candidates" : 62109,
+    "candidates" : 62376,
     "code" : "HK",
     "count" : 34,
     "enabled" : true,
@@ -528,7 +528,7 @@
     "path" : "countries/UA.txt"
   },
   {
-    "candidates" : 562331,
+    "candidates" : 562064,
     "code" : "US",
     "count" : 34,
     "enabled" : true,
