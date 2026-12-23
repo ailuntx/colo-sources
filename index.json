@@ -530,7 +530,7 @@
   {
     "candidates" : 565851,
     "code" : "US",
-    "count" : 0,
+    "count" : 34,
     "enabled" : true,
     "name" : "美国",
     "path" : "countries/US.txt"
