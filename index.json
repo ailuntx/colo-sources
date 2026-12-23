@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 57,
     "code" : "AT",
     "count" : 18,
     "enabled" : true,
@@ -90,7 +90,7 @@
   {
     "candidates" : 63,
     "code" : "CA",
-    "count" : 0,
+    "count" : 14,
     "enabled" : true,
     "name" : "加拿大",
     "path" : "countries/CA.txt"
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 62,
+    "candidates" : 20,
     "code" : "CZ",
     "count" : 0,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 690,
+    "candidates" : 714,
     "code" : "ES",
     "count" : 0,
     "enabled" : true,
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 138,
+    "candidates" : 155,
     "code" : "IT",
     "count" : 0,
     "enabled" : true,
