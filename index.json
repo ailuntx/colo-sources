@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 70,
+    "candidates" : 71,
     "code" : "NL",
     "count" : 24,
     "enabled" : true,
@@ -506,7 +506,7 @@
   {
     "candidates" : 31,
     "code" : "TR",
-    "count" : 0,
+    "count" : 6,
     "enabled" : true,
     "name" : "土耳其",
     "path" : "countries/TR.txt"
@@ -520,7 +520,7 @@
     "path" : "countries/TW.txt"
   },
   {
-    "candidates" : 2,
+    "candidates" : 1,
     "code" : "UA",
     "count" : 0,
     "enabled" : true,
