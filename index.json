@@ -170,7 +170,7 @@
   {
     "candidates" : 42,
     "code" : "FI",
-    "count" : 19,
+    "count" : 12,
     "enabled" : true,
     "name" : "芬兰",
     "path" : "countries/FI.txt"
