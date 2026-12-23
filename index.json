@@ -64,7 +64,7 @@
     "path" : "countries/BE.txt"
   },
   {
-    "candidates" : 51,
+    "candidates" : 49,
     "code" : "BG",
     "count" : 0,
     "enabled" : true,
@@ -82,7 +82,7 @@
   {
     "candidates" : 17,
     "code" : "BR",
-    "count" : 0,
+    "count" : 2,
     "enabled" : true,
     "name" : "巴西",
     "path" : "countries/BR.txt"
@@ -200,7 +200,7 @@
     "path" : "countries/GE.txt"
   },
   {
-    "candidates" : 11,
+    "candidates" : 12,
     "code" : "GR",
     "count" : 0,
     "enabled" : true,
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 48,
+    "candidates" : 49,
     "code" : "RO",
     "count" : 0,
     "enabled" : true,
