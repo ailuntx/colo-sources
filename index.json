@@ -152,7 +152,7 @@
     "path" : "countries/DO.txt"
   },
   {
-    "candidates" : 36,
+    "candidates" : 35,
     "code" : "EE",
     "count" : 11,
     "enabled" : true,
@@ -304,7 +304,7 @@
     "path" : "countries/KZ.txt"
   },
   {
-    "candidates" : 57,
+    "candidates" : 58,
     "code" : "LT",
     "count" : 20,
     "enabled" : true,
