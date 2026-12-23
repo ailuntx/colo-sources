@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 719,
+    "candidates" : 721,
     "code" : "ES",
     "count" : 0,
     "enabled" : true,
@@ -464,7 +464,7 @@
     "path" : "countries/SA.txt"
   },
   {
-    "candidates" : 148,
+    "candidates" : 146,
     "code" : "SE",
     "count" : 0,
     "enabled" : true,
