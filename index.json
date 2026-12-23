@@ -1,6 +1,6 @@
 [
   {
-    "candidates" : 12,
+    "candidates" : 13,
     "code" : "AE",
     "count" : 3,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 53,
+    "candidates" : 57,
     "code" : "CZ",
     "count" : 0,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 658,
+    "candidates" : 669,
     "code" : "ES",
     "count" : 0,
     "enabled" : true,
@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 88,
+    "candidates" : 70,
     "code" : "FR",
     "count" : 0,
     "enabled" : true,
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 135,
+    "candidates" : 136,
     "code" : "IT",
     "count" : 0,
     "enabled" : true,
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 100,
+    "candidates" : 101,
     "code" : "PL",
     "count" : 14,
     "enabled" : true,
@@ -450,7 +450,7 @@
   {
     "candidates" : 6,
     "code" : "RU",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "俄罗斯",
     "path" : "countries/RU.txt"
