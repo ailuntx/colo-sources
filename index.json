@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 87,
+    "candidates" : 88,
     "code" : "FR",
     "count" : 0,
     "enabled" : true,
@@ -258,7 +258,7 @@
   {
     "candidates" : 16,
     "code" : "IS",
-    "count" : 0,
+    "count" : 1,
     "enabled" : true,
     "name" : "冰岛",
     "path" : "countries/IS.txt"
@@ -416,7 +416,7 @@
     "path" : "countries/PK.txt"
   },
   {
-    "candidates" : 142,
+    "candidates" : 141,
     "code" : "PL",
     "count" : 0,
     "enabled" : true,
