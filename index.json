@@ -466,7 +466,7 @@
   {
     "candidates" : 163,
     "code" : "SE",
-    "count" : 16,
+    "count" : 33,
     "enabled" : true,
     "name" : "瑞典",
     "path" : "countries/SE.txt"
