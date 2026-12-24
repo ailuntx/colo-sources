@@ -386,7 +386,7 @@
   {
     "candidates" : 3,
     "code" : "NZ",
-    "count" : 1,
+    "count" : 3,
     "enabled" : true,
     "name" : "新西兰",
     "path" : "countries/NZ.txt"
@@ -474,7 +474,7 @@
   {
     "candidates" : 122,
     "code" : "SG",
-    "count" : 16,
+    "count" : 27,
     "enabled" : true,
     "name" : "新加坡",
     "path" : "countries/SG.txt"
