@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 193,
+    "candidates" : 197,
     "code" : "AT",
     "count" : 25,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 9,
+    "candidates" : 10,
     "code" : "CZ",
     "count" : 6,
     "enabled" : true,
@@ -242,7 +242,7 @@
   {
     "candidates" : 12,
     "code" : "IL",
-    "count" : 1,
+    "count" : 3,
     "enabled" : true,
     "name" : "以色列",
     "path" : "countries/IL.txt"
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 67,
+    "candidates" : 62,
     "code" : "IT",
     "count" : 1,
     "enabled" : true,
