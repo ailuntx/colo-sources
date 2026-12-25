@@ -306,7 +306,7 @@
   {
     "candidates" : 56,
     "code" : "LT",
-    "count" : 8,
+    "count" : 25,
     "enabled" : true,
     "name" : "立陶宛",
     "path" : "countries/LT.txt"
@@ -328,7 +328,7 @@
     "path" : "countries/LV.txt"
   },
   {
-    "candidates" : 10,
+    "candidates" : 16,
     "code" : "MD",
     "count" : 0,
     "enabled" : true,
@@ -432,7 +432,7 @@
     "path" : "countries/PT.txt"
   },
   {
-    "candidates" : 47,
+    "candidates" : 41,
     "code" : "RO",
     "count" : 2,
     "enabled" : true,
