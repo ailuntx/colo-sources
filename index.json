@@ -176,7 +176,7 @@
     "path" : "countries/FI.txt"
   },
   {
-    "candidates" : 46,
+    "candidates" : 47,
     "code" : "FR",
     "count" : 15,
     "enabled" : true,
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 37,
+    "candidates" : 36,
     "code" : "IT",
     "count" : 14,
     "enabled" : true,
