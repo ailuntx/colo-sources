@@ -34,7 +34,7 @@
   {
     "candidates" : 74,
     "code" : "AT",
-    "count" : 23,
+    "count" : 12,
     "enabled" : true,
     "name" : "奥地利",
     "path" : "countries/AT.txt"
@@ -162,7 +162,7 @@
   {
     "candidates" : 588,
     "code" : "ES",
-    "count" : 18,
+    "count" : 16,
     "enabled" : true,
     "name" : "西班牙",
     "path" : "countries/ES.txt"
