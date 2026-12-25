@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4939,
+    "candidates" : 4940,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -168,9 +168,9 @@
     "path" : "countries/ES.txt"
   },
   {
-    "candidates" : 45,
+    "candidates" : 43,
     "code" : "FI",
-    "count" : 23,
+    "count" : 22,
     "enabled" : true,
     "name" : "芬兰",
     "path" : "countries/FI.txt"
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 73,
+    "candidates" : 74,
     "code" : "NL",
     "count" : 31,
     "enabled" : true,
@@ -434,7 +434,7 @@
   {
     "candidates" : 40,
     "code" : "RO",
-    "count" : 9,
+    "count" : 5,
     "enabled" : true,
     "name" : "罗马尼亚",
     "path" : "countries/RO.txt"
