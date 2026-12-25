@@ -10,7 +10,7 @@
   {
     "candidates" : 4,
     "code" : "AL",
-    "count" : 1,
+    "count" : 0,
     "enabled" : true,
     "name" : "阿尔巴尼亚",
     "path" : "countries/AL.txt"
@@ -114,7 +114,7 @@
   {
     "candidates" : 6,
     "code" : "CY",
-    "count" : 5,
+    "count" : 4,
     "enabled" : true,
     "name" : "塞浦路斯",
     "path" : "countries/CY.txt"
