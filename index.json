@@ -226,7 +226,7 @@
   {
     "candidates" : 8,
     "code" : "ID",
-    "count" : 3,
+    "count" : 2,
     "enabled" : true,
     "name" : "印度尼西亚",
     "path" : "countries/ID.txt"
@@ -338,7 +338,7 @@
   {
     "candidates" : 7,
     "code" : "MX",
-    "count" : 3,
+    "count" : 4,
     "enabled" : true,
     "name" : "墨西哥",
     "path" : "countries/MX.txt"
