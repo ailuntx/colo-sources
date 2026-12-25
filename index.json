@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 4940,
+    "candidates" : 4942,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -368,9 +368,9 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 74,
+    "candidates" : 72,
     "code" : "NL",
-    "count" : 31,
+    "count" : 29,
     "enabled" : true,
     "name" : "荷兰",
     "path" : "countries/NL.txt"
