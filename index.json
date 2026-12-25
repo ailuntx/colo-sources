@@ -162,7 +162,7 @@
   {
     "candidates" : 535,
     "code" : "ES",
-    "count" : 16,
+    "count" : 4,
     "enabled" : true,
     "name" : "西班牙",
     "path" : "countries/ES.txt"
