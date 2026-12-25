@@ -210,7 +210,7 @@
   {
     "candidates" : 67943,
     "code" : "HK",
-    "count" : 44,
+    "count" : 35,
     "enabled" : true,
     "name" : "香港",
     "path" : "countries/HK.txt"
@@ -474,7 +474,7 @@
   {
     "candidates" : 123,
     "code" : "SG",
-    "count" : 34,
+    "count" : 33,
     "enabled" : true,
     "name" : "新加坡",
     "path" : "countries/SG.txt"
