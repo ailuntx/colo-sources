@@ -186,7 +186,7 @@
   {
     "candidates" : 34336,
     "code" : "GB",
-    "count" : 48,
+    "count" : 47,
     "enabled" : true,
     "name" : "英国",
     "path" : "countries/GB.txt"
