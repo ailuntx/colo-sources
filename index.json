@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 162,
+    "candidates" : 165,
     "code" : "AT",
     "count" : 25,
     "enabled" : true,
@@ -120,7 +120,7 @@
     "path" : "countries/CY.txt"
   },
   {
-    "candidates" : 56,
+    "candidates" : 58,
     "code" : "CZ",
     "count" : 5,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5067,
+    "candidates" : 5059,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -160,9 +160,9 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 336,
+    "candidates" : 337,
     "code" : "ES",
-    "count" : 16,
+    "count" : 11,
     "enabled" : true,
     "name" : "西班牙",
     "path" : "countries/ES.txt"
@@ -264,7 +264,7 @@
     "path" : "countries/IS.txt"
   },
   {
-    "candidates" : 110,
+    "candidates" : 111,
     "code" : "IT",
     "count" : 16,
     "enabled" : true,
@@ -296,7 +296,7 @@
     "path" : "countries/KR.txt"
   },
   {
-    "candidates" : 33,
+    "candidates" : 34,
     "code" : "KZ",
     "count" : 11,
     "enabled" : true,
