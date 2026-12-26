@@ -106,7 +106,7 @@
   {
     "candidates" : 6,
     "code" : "CL",
-    "count" : 3,
+    "count" : 0,
     "enabled" : true,
     "name" : "智利",
     "path" : "countries/CL.txt"
@@ -226,7 +226,7 @@
   {
     "candidates" : 8,
     "code" : "ID",
-    "count" : 3,
+    "count" : 0,
     "enabled" : true,
     "name" : "印度尼西亚",
     "path" : "countries/ID.txt"
@@ -250,7 +250,7 @@
   {
     "candidates" : 65,
     "code" : "IN",
-    "count" : 17,
+    "count" : 6,
     "enabled" : true,
     "name" : "印度",
     "path" : "countries/IN.txt"
