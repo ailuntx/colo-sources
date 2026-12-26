@@ -122,7 +122,7 @@
   {
     "candidates" : 20,
     "code" : "CZ",
-    "count" : 5,
+    "count" : 0,
     "enabled" : true,
     "name" : "捷克",
     "path" : "countries/CZ.txt"
