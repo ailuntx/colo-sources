@@ -32,7 +32,7 @@
     "path" : "countries/AR.txt"
   },
   {
-    "candidates" : 218,
+    "candidates" : 222,
     "code" : "AT",
     "count" : 25,
     "enabled" : true,
@@ -128,7 +128,7 @@
     "path" : "countries/CZ.txt"
   },
   {
-    "candidates" : 5134,
+    "candidates" : 5137,
     "code" : "DE",
     "count" : 50,
     "enabled" : true,
@@ -160,7 +160,7 @@
     "path" : "countries/EE.txt"
   },
   {
-    "candidates" : 314,
+    "candidates" : 307,
     "code" : "ES",
     "count" : 5,
     "enabled" : true,
@@ -368,7 +368,7 @@
     "path" : "countries/NG.txt"
   },
   {
-    "candidates" : 73,
+    "candidates" : 74,
     "code" : "NL",
     "count" : 32,
     "enabled" : true,
@@ -506,7 +506,7 @@
   {
     "candidates" : 31,
     "code" : "TR",
-    "count" : 1,
+    "count" : 8,
     "enabled" : true,
     "name" : "土耳其",
     "path" : "countries/TR.txt"
@@ -520,7 +520,7 @@
     "path" : "countries/TW.txt"
   },
   {
-    "candidates" : 2,
+    "candidates" : 1,
     "code" : "UA",
     "count" : 0,
     "enabled" : true,
